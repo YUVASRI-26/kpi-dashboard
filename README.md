@@ -3,7 +3,7 @@
 
 An interactive business dashboard built with Streamlit and Plotly for the Rabtech Academy Task 5 (Interactive Dashboard & KPI Visualizations).
 
-**Live dashboard:** PASTE-YOUR-STREAMLIT-LINK-HERE
+**Live dashboard:** https://kpi-dashboard-bkzxgw2vsf6bb9sjlq6db2.streamlit.app/
 **Dashboard PDF export:** [Dashboard_PDF.pdf](Dashboard_PDF.pdf)
 
 ## KPIs
