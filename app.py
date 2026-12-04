@@ -32,6 +32,8 @@ def load_data():
     orders = orders.merge(customers[["customer_id", "channel"]], on="customer_id")
     return orders, customers, spend
 
+orders, customers, spend = load_data()
+
 # ---------- 2. Sidebar filters (slicers) ----------
 st.sidebar.header("Filters")
 
