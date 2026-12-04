@@ -1,3 +1,4 @@
+from pathlib import Path
 import pandas as pd
 import plotly.express as px
 import streamlit as st
@@ -15,16 +16,21 @@ ISO = {
 
 
 # ---------- 1. Load data (cached) ----------
+def find_file(name):
+    # look in data/, then data/data/, then the top level
+    for p in (Path("data") / name, Path("data/data") / name, Path(name)):
+        if p.exists():
+            return p
+    raise FileNotFoundError(name)
+
+
 @st.cache_data
 def load_data():
-    orders = pd.read_csv("data/orders.csv", parse_dates=["order_date"])
-    customers = pd.read_csv("data/customers.csv", parse_dates=["signup_date", "churn_date"])
-    spend = pd.read_csv("data/marketing_spend.csv", parse_dates=["month"])
+    orders = pd.read_csv(find_file("orders.csv"), parse_dates=["order_date"])
+    customers = pd.read_csv(find_file("customers.csv"), parse_dates=["signup_date", "churn_date"])
+    spend = pd.read_csv(find_file("marketing_spend.csv"), parse_dates=["month"])
     orders = orders.merge(customers[["customer_id", "channel"]], on="customer_id")
     return orders, customers, spend
-
-
-orders, customers, spend = load_data()
 
 # ---------- 2. Sidebar filters (slicers) ----------
 st.sidebar.header("Filters")
