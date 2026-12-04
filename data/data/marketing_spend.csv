@@ -1,0 +1,1069 @@
+month,channel,country,spend
+2024-01-01,Email,Australia,292.92
+2024-01-01,Email,Canada,286.75
+2024-01-01,Email,India,759.98
+2024-01-01,Email,Singapore,314.79
+2024-01-01,Email,United Arab Emirates,258.55
+2024-01-01,Email,United Kingdom,316.77
+2024-01-01,Email,United States,864.07
+2024-01-01,Organic,Australia,171.18
+2024-01-01,Organic,Canada,604.91
+2024-01-01,Organic,Germany,346.61
+2024-01-01,Organic,India,486.07
+2024-01-01,Organic,Singapore,163.53
+2024-01-01,Organic,United Arab Emirates,153.53
+2024-01-01,Organic,United Kingdom,130.14
+2024-01-01,Organic,United States,758.07
+2024-01-01,Paid Search,Canada,985.37
+2024-01-01,Paid Search,Germany,855.19
+2024-01-01,Paid Search,India,5232.46
+2024-01-01,Paid Search,Singapore,1940.44
+2024-01-01,Paid Search,United Arab Emirates,1649.45
+2024-01-01,Paid Search,United Kingdom,2484.03
+2024-01-01,Paid Search,United States,2998.23
+2024-01-01,Referral,Australia,387.61
+2024-01-01,Referral,Canada,466.1
+2024-01-01,Referral,India,2288.18
+2024-01-01,Referral,United Arab Emirates,1491.87
+2024-01-01,Referral,United States,369.09
+2024-01-01,Social Media,Australia,1605.14
+2024-01-01,Social Media,Canada,1534.17
+2024-01-01,Social Media,Germany,617.06
+2024-01-01,Social Media,India,8926.71
+2024-01-01,Social Media,Singapore,2446.07
+2024-01-01,Social Media,United States,3276.61
+2024-02-01,Email,Australia,694.28
+2024-02-01,Email,Germany,639.27
+2024-02-01,Email,India,1380.3
+2024-02-01,Email,United Arab Emirates,286.25
+2024-02-01,Email,United States,287.78
+2024-02-01,Organic,Australia,150.17
+2024-02-01,Organic,Germany,135.81
+2024-02-01,Organic,India,1065.68
+2024-02-01,Organic,Singapore,301.1
+2024-02-01,Organic,United Arab Emirates,262.57
+2024-02-01,Organic,United Kingdom,521.2
+2024-02-01,Organic,United States,252.55
+2024-02-01,Paid Search,Australia,1037.63
+2024-02-01,Paid Search,Canada,1827.28
+2024-02-01,Paid Search,Germany,1787.08
+2024-02-01,Paid Search,India,8232.42
+2024-02-01,Paid Search,Singapore,883.17
+2024-02-01,Paid Search,United Arab Emirates,1658.1
+2024-02-01,Paid Search,United Kingdom,2330.58
+2024-02-01,Paid Search,United States,1935.24
+2024-02-01,Referral,Australia,453.29
+2024-02-01,Referral,India,2409.81
+2024-02-01,Referral,United Arab Emirates,730.4
+2024-02-01,Referral,United States,470.53
+2024-02-01,Social Media,Australia,741.04
+2024-02-01,Social Media,Germany,1425.12
+2024-02-01,Social Media,India,5472.56
+2024-02-01,Social Media,Singapore,653.55
+2024-02-01,Social Media,United Arab Emirates,766.17
+2024-02-01,Social Media,United Kingdom,1316.38
+2024-02-01,Social Media,United States,3793.52
+2024-03-01,Email,Australia,803.77
+2024-03-01,Email,Canada,346.03
+2024-03-01,Email,India,673.31
+2024-03-01,Email,United Arab Emirates,264.99
+2024-03-01,Email,United Kingdom,993.69
+2024-03-01,Organic,Australia,517.1
+2024-03-01,Organic,Canada,276.91
+2024-03-01,Organic,Germany,313.18
+2024-03-01,Organic,India,479.78
+2024-03-01,Organic,Singapore,126.84
+2024-03-01,Organic,United Arab Emirates,147.28
+2024-03-01,Organic,United Kingdom,302.52
+2024-03-01,Organic,United States,542.21
+2024-03-01,Paid Search,Canada,3930.94
+2024-03-01,Paid Search,Germany,1868.55
+2024-03-01,Paid Search,India,4915.49
+2024-03-01,Paid Search,Singapore,1942.91
+2024-03-01,Paid Search,United Arab Emirates,1042.88
+2024-03-01,Paid Search,United Kingdom,2886.89
+2024-03-01,Paid Search,United States,5040.21
+2024-03-01,Referral,Australia,401.51
+2024-03-01,Referral,Germany,357.96
+2024-03-01,Referral,India,669.08
+2024-03-01,Referral,United Arab Emirates,398.31
+2024-03-01,Referral,United Kingdom,895.47
+2024-03-01,Referral,United States,1240.0
+2024-03-01,Social Media,Australia,567.23
+2024-03-01,Social Media,Germany,626.98
+2024-03-01,Social Media,India,5468.0
+2024-03-01,Social Media,Singapore,672.62
+2024-03-01,Social Media,United Arab Emirates,755.25
+2024-03-01,Social Media,United Kingdom,1218.41
+2024-03-01,Social Media,United States,3317.74
+2024-04-01,Email,Australia,608.64
+2024-04-01,Email,Germany,358.05
+2024-04-01,Email,India,1755.12
+2024-04-01,Email,United Kingdom,1143.22
+2024-04-01,Email,United States,280.09
+2024-04-01,Organic,Australia,353.96
+2024-04-01,Organic,Canada,515.09
+2024-04-01,Organic,Germany,325.22
+2024-04-01,Organic,India,629.19
+2024-04-01,Organic,Singapore,163.73
+2024-04-01,Organic,United Arab Emirates,162.58
+2024-04-01,Organic,United Kingdom,340.41
+2024-04-01,Organic,United States,980.47
+2024-04-01,Paid Search,Australia,4770.38
+2024-04-01,Paid Search,Canada,2114.5
+2024-04-01,Paid Search,Germany,2117.29
+2024-04-01,Paid Search,India,6960.55
+2024-04-01,Paid Search,Singapore,1079.47
+2024-04-01,Paid Search,United Kingdom,4307.63
+2024-04-01,Paid Search,United States,1619.28
+2024-04-01,Referral,Australia,706.36
+2024-04-01,Referral,Germany,339.03
+2024-04-01,Referral,India,1513.55
+2024-04-01,Referral,United Kingdom,474.89
+2024-04-01,Referral,United States,743.84
+2024-04-01,Social Media,Canada,817.48
+2024-04-01,Social Media,Germany,1180.03
+2024-04-01,Social Media,India,6611.01
+2024-04-01,Social Media,Singapore,1816.99
+2024-04-01,Social Media,United Arab Emirates,713.86
+2024-04-01,Social Media,United Kingdom,2513.18
+2024-04-01,Social Media,United States,1851.39
+2024-05-01,Email,Australia,560.11
+2024-05-01,Email,Germany,684.8
+2024-05-01,Email,India,911.24
+2024-05-01,Email,Singapore,562.76
+2024-05-01,Email,United Arab Emirates,290.73
+2024-05-01,Email,United Kingdom,328.21
+2024-05-01,Email,United States,566.97
+2024-05-01,Organic,Australia,159.74
+2024-05-01,Organic,India,1680.55
+2024-05-01,Organic,United Arab Emirates,246.83
+2024-05-01,Organic,United Kingdom,164.99
+2024-05-01,Organic,United States,1589.92
+2024-05-01,Paid Search,Australia,748.94
+2024-05-01,Paid Search,Germany,2248.26
+2024-05-01,Paid Search,India,8474.05
+2024-05-01,Paid Search,Singapore,1927.03
+2024-05-01,Paid Search,United Kingdom,1772.84
+2024-05-01,Paid Search,United States,5284.02
+2024-05-01,Referral,Australia,340.26
+2024-05-01,Referral,Germany,1016.88
+2024-05-01,Referral,India,1608.23
+2024-05-01,Referral,United Arab Emirates,451.53
+2024-05-01,Referral,United Kingdom,668.85
+2024-05-01,Referral,United States,416.54
+2024-05-01,Social Media,Australia,2460.87
+2024-05-01,Social Media,Canada,574.74
+2024-05-01,Social Media,Germany,1185.73
+2024-05-01,Social Media,India,6431.13
+2024-05-01,Social Media,Singapore,1913.15
+2024-05-01,Social Media,United Arab Emirates,678.25
+2024-05-01,Social Media,United States,2167.42
+2024-06-01,Email,India,977.96
+2024-06-01,Email,United Arab Emirates,262.08
+2024-06-01,Email,United States,689.7
+2024-06-01,Organic,Australia,166.45
+2024-06-01,Organic,Germany,250.87
+2024-06-01,Organic,India,885.46
+2024-06-01,Organic,United Arab Emirates,812.16
+2024-06-01,Organic,United Kingdom,148.36
+2024-06-01,Organic,United States,441.45
+2024-06-01,Paid Search,Australia,3193.26
+2024-06-01,Paid Search,Canada,1952.88
+2024-06-01,Paid Search,Germany,1522.15
+2024-06-01,Paid Search,India,4271.93
+2024-06-01,Paid Search,Singapore,979.99
+2024-06-01,Paid Search,United Arab Emirates,2146.07
+2024-06-01,Paid Search,United Kingdom,796.45
+2024-06-01,Paid Search,United States,5693.63
+2024-06-01,Referral,Australia,330.27
+2024-06-01,Referral,Canada,362.72
+2024-06-01,Referral,Germany,335.44
+2024-06-01,Referral,India,2264.56
+2024-06-01,Referral,United Kingdom,773.78
+2024-06-01,Social Media,Australia,809.6
+2024-06-01,Social Media,Canada,1142.52
+2024-06-01,Social Media,Germany,1511.07
+2024-06-01,Social Media,India,8448.4
+2024-06-01,Social Media,Singapore,1508.37
+2024-06-01,Social Media,United Arab Emirates,2492.09
+2024-06-01,Social Media,United Kingdom,832.36
+2024-06-01,Social Media,United States,2377.8
+2024-07-01,Email,Australia,265.28
+2024-07-01,Organic,Australia,331.12
+2024-07-01,Organic,Canada,532.32
+2024-07-01,Organic,Germany,422.33
+2024-07-01,Organic,India,1268.65
+2024-07-01,Organic,United Arab Emirates,594.69
+2024-07-01,Organic,United Kingdom,970.24
+2024-07-01,Organic,United States,539.47
+2024-07-01,Paid Search,Australia,1553.85
+2024-07-01,Paid Search,Germany,1646.3
+2024-07-01,Paid Search,India,5714.47
+2024-07-01,Paid Search,Singapore,735.16
+2024-07-01,Paid Search,United Arab Emirates,2107.83
+2024-07-01,Paid Search,United Kingdom,4603.62
+2024-07-01,Paid Search,United States,4549.35
+2024-07-01,Referral,Australia,435.7
+2024-07-01,Referral,Germany,731.75
+2024-07-01,Referral,India,2655.94
+2024-07-01,Referral,Singapore,460.83
+2024-07-01,Referral,United Arab Emirates,400.59
+2024-07-01,Referral,United Kingdom,349.53
+2024-07-01,Referral,United States,1186.79
+2024-07-01,Social Media,Australia,719.93
+2024-07-01,Social Media,Canada,1321.45
+2024-07-01,Social Media,India,4652.47
+2024-07-01,Social Media,Singapore,1272.02
+2024-07-01,Social Media,United Arab Emirates,795.6
+2024-07-01,Social Media,United Kingdom,1365.01
+2024-07-01,Social Media,United States,2896.9
+2024-08-01,Email,Canada,246.72
+2024-08-01,Email,Germany,265.22
+2024-08-01,Email,India,877.89
+2024-08-01,Email,United Arab Emirates,657.35
+2024-08-01,Email,United Kingdom,713.12
+2024-08-01,Email,United States,1243.53
+2024-08-01,Organic,Australia,176.22
+2024-08-01,Organic,Canada,276.97
+2024-08-01,Organic,Germany,536.89
+2024-08-01,Organic,India,981.45
+2024-08-01,Organic,Singapore,150.54
+2024-08-01,Organic,United Arab Emirates,333.3
+2024-08-01,Organic,United States,141.03
+2024-08-01,Paid Search,Australia,1070.56
+2024-08-01,Paid Search,Canada,1052.91
+2024-08-01,Paid Search,Germany,839.23
+2024-08-01,Paid Search,India,4328.75
+2024-08-01,Paid Search,Singapore,1566.25
+2024-08-01,Paid Search,United Kingdom,731.72
+2024-08-01,Paid Search,United States,2894.07
+2024-08-01,Referral,Germany,1370.24
+2024-08-01,Referral,India,1190.27
+2024-08-01,Referral,Singapore,349.99
+2024-08-01,Referral,United Arab Emirates,917.42
+2024-08-01,Referral,United Kingdom,1101.37
+2024-08-01,Referral,United States,431.66
+2024-08-01,Social Media,Australia,724.06
+2024-08-01,Social Media,Canada,665.13
+2024-08-01,Social Media,Germany,772.77
+2024-08-01,Social Media,India,3552.24
+2024-08-01,Social Media,United Kingdom,759.07
+2024-08-01,Social Media,United States,610.25
+2024-09-01,Email,Germany,749.48
+2024-09-01,Email,India,712.3
+2024-09-01,Email,Singapore,260.64
+2024-09-01,Email,United Arab Emirates,271.77
+2024-09-01,Organic,Australia,241.22
+2024-09-01,Organic,Canada,160.62
+2024-09-01,Organic,Germany,331.19
+2024-09-01,Organic,India,969.91
+2024-09-01,Organic,United Arab Emirates,302.05
+2024-09-01,Organic,United Kingdom,512.65
+2024-09-01,Organic,United States,836.15
+2024-09-01,Paid Search,Australia,1009.4
+2024-09-01,Paid Search,Germany,744.55
+2024-09-01,Paid Search,India,4931.24
+2024-09-01,Paid Search,United Arab Emirates,1815.2
+2024-09-01,Paid Search,United Kingdom,2711.7
+2024-09-01,Paid Search,United States,3970.87
+2024-09-01,Referral,Australia,467.15
+2024-09-01,Referral,India,2173.41
+2024-09-01,Referral,Singapore,397.07
+2024-09-01,Referral,United Kingdom,828.94
+2024-09-01,Social Media,Australia,1122.12
+2024-09-01,Social Media,Canada,686.19
+2024-09-01,Social Media,Germany,1183.66
+2024-09-01,Social Media,India,9177.98
+2024-09-01,Social Media,United Arab Emirates,1557.53
+2024-09-01,Social Media,United Kingdom,2519.71
+2024-09-01,Social Media,United States,3447.98
+2024-10-01,Email,Germany,250.44
+2024-10-01,Email,India,256.66
+2024-10-01,Email,Singapore,697.84
+2024-10-01,Email,United Arab Emirates,263.5
+2024-10-01,Email,United Kingdom,283.57
+2024-10-01,Organic,Canada,128.01
+2024-10-01,Organic,Germany,169.14
+2024-10-01,Organic,India,1380.71
+2024-10-01,Organic,United Arab Emirates,142.34
+2024-10-01,Organic,United Kingdom,164.55
+2024-10-01,Organic,United States,155.84
+2024-10-01,Paid Search,Australia,1868.73
+2024-10-01,Paid Search,Canada,738.23
+2024-10-01,Paid Search,Germany,3194.29
+2024-10-01,Paid Search,India,6553.54
+2024-10-01,Paid Search,Singapore,1078.18
+2024-10-01,Paid Search,United Arab Emirates,1601.79
+2024-10-01,Paid Search,United Kingdom,2563.14
+2024-10-01,Paid Search,United States,2367.96
+2024-10-01,Referral,Australia,395.84
+2024-10-01,Referral,Canada,320.01
+2024-10-01,Referral,Germany,448.57
+2024-10-01,Referral,India,922.49
+2024-10-01,Referral,Singapore,398.46
+2024-10-01,Referral,United Arab Emirates,455.21
+2024-10-01,Referral,United Kingdom,320.8
+2024-10-01,Referral,United States,2339.86
+2024-10-01,Social Media,Australia,1215.33
+2024-10-01,Social Media,Canada,669.32
+2024-10-01,Social Media,India,6103.56
+2024-10-01,Social Media,United Kingdom,750.08
+2024-10-01,Social Media,United States,4707.66
+2024-11-01,Email,Germany,353.01
+2024-11-01,Email,India,551.92
+2024-11-01,Email,Singapore,322.7
+2024-11-01,Email,United States,340.49
+2024-11-01,Organic,Australia,288.0
+2024-11-01,Organic,Canada,460.92
+2024-11-01,Organic,Germany,322.41
+2024-11-01,Organic,India,1122.65
+2024-11-01,Organic,Singapore,314.58
+2024-11-01,Organic,United States,610.26
+2024-11-01,Paid Search,Australia,831.11
+2024-11-01,Paid Search,Canada,2156.4
+2024-11-01,Paid Search,Germany,749.38
+2024-11-01,Paid Search,India,6373.33
+2024-11-01,Paid Search,Singapore,1899.07
+2024-11-01,Paid Search,United Arab Emirates,2965.5
+2024-11-01,Paid Search,United Kingdom,785.1
+2024-11-01,Paid Search,United States,1001.5
+2024-11-01,Referral,Australia,351.36
+2024-11-01,Referral,Canada,327.48
+2024-11-01,Referral,Germany,1630.21
+2024-11-01,Referral,India,3358.42
+2024-11-01,Referral,United Arab Emirates,380.69
+2024-11-01,Referral,United Kingdom,781.41
+2024-11-01,Referral,United States,1331.49
+2024-11-01,Social Media,Australia,1455.31
+2024-11-01,Social Media,Germany,2542.67
+2024-11-01,Social Media,India,5706.68
+2024-11-01,Social Media,Singapore,3444.28
+2024-11-01,Social Media,United Arab Emirates,564.57
+2024-11-01,Social Media,United Kingdom,590.1
+2024-12-01,Email,Germany,937.76
+2024-12-01,Email,India,257.86
+2024-12-01,Email,Singapore,332.29
+2024-12-01,Email,United States,298.94
+2024-12-01,Organic,Australia,125.16
+2024-12-01,Organic,Canada,354.21
+2024-12-01,Organic,Germany,340.6
+2024-12-01,Organic,India,950.03
+2024-12-01,Organic,Singapore,494.2
+2024-12-01,Organic,United Arab Emirates,159.91
+2024-12-01,Organic,United Kingdom,362.32
+2024-12-01,Organic,United States,786.2
+2024-12-01,Paid Search,Australia,808.06
+2024-12-01,Paid Search,Canada,1061.23
+2024-12-01,Paid Search,Germany,4336.3
+2024-12-01,Paid Search,India,6815.83
+2024-12-01,Paid Search,Singapore,773.59
+2024-12-01,Paid Search,United Arab Emirates,2670.91
+2024-12-01,Paid Search,United Kingdom,2272.72
+2024-12-01,Paid Search,United States,4331.73
+2024-12-01,Referral,Canada,819.32
+2024-12-01,Referral,India,2106.0
+2024-12-01,Referral,United Arab Emirates,383.28
+2024-12-01,Referral,United Kingdom,345.42
+2024-12-01,Social Media,Australia,2234.1
+2024-12-01,Social Media,Canada,563.34
+2024-12-01,Social Media,Germany,2359.27
+2024-12-01,Social Media,India,9738.06
+2024-12-01,Social Media,United Arab Emirates,776.79
+2024-12-01,Social Media,United Kingdom,832.62
+2024-12-01,Social Media,United States,651.59
+2025-01-01,Email,Germany,303.92
+2025-01-01,Email,United Kingdom,631.83
+2025-01-01,Email,United States,310.3
+2025-01-01,Organic,Australia,316.04
+2025-01-01,Organic,Canada,353.04
+2025-01-01,Organic,Germany,447.1
+2025-01-01,Organic,India,1545.33
+2025-01-01,Organic,Singapore,157.87
+2025-01-01,Organic,United Kingdom,500.86
+2025-01-01,Organic,United States,698.38
+2025-01-01,Paid Search,Australia,838.49
+2025-01-01,Paid Search,Canada,2113.38
+2025-01-01,Paid Search,Germany,2039.76
+2025-01-01,Paid Search,India,6315.84
+2025-01-01,Paid Search,Singapore,5315.21
+2025-01-01,Paid Search,United States,4052.08
+2025-01-01,Referral,Australia,353.21
+2025-01-01,Referral,Germany,356.11
+2025-01-01,Referral,India,5648.06
+2025-01-01,Referral,United Arab Emirates,725.31
+2025-01-01,Referral,United Kingdom,391.42
+2025-01-01,Referral,United States,2145.57
+2025-01-01,Social Media,Australia,740.74
+2025-01-01,Social Media,Germany,775.87
+2025-01-01,Social Media,India,7327.76
+2025-01-01,Social Media,Singapore,653.08
+2025-01-01,Social Media,United Arab Emirates,1401.47
+2025-01-01,Social Media,United Kingdom,3688.62
+2025-01-01,Social Media,United States,1676.98
+2025-02-01,Email,India,1241.95
+2025-02-01,Organic,Australia,166.06
+2025-02-01,Organic,Canada,175.47
+2025-02-01,Organic,India,721.2
+2025-02-01,Organic,United Arab Emirates,135.24
+2025-02-01,Organic,United Kingdom,360.58
+2025-02-01,Organic,United States,348.41
+2025-02-01,Paid Search,Australia,1718.95
+2025-02-01,Paid Search,Canada,928.81
+2025-02-01,Paid Search,India,2682.02
+2025-02-01,Paid Search,Singapore,2973.59
+2025-02-01,Paid Search,United Kingdom,2557.65
+2025-02-01,Paid Search,United States,5070.76
+2025-02-01,Referral,Australia,377.42
+2025-02-01,Referral,Germany,395.26
+2025-02-01,Referral,India,3078.97
+2025-02-01,Referral,Singapore,363.68
+2025-02-01,Referral,United Kingdom,670.89
+2025-02-01,Referral,United States,973.48
+2025-02-01,Social Media,Australia,815.09
+2025-02-01,Social Media,Germany,1156.93
+2025-02-01,Social Media,India,4027.0
+2025-02-01,Social Media,United Arab Emirates,581.93
+2025-02-01,Social Media,United States,2955.56
+2025-03-01,Email,Australia,317.7
+2025-03-01,Email,India,350.87
+2025-03-01,Email,Singapore,845.36
+2025-03-01,Email,United States,329.48
+2025-03-01,Organic,Australia,500.49
+2025-03-01,Organic,Canada,316.85
+2025-03-01,Organic,India,1376.99
+2025-03-01,Organic,United Arab Emirates,262.4
+2025-03-01,Organic,United Kingdom,249.02
+2025-03-01,Organic,United States,442.09
+2025-03-01,Paid Search,Australia,2736.74
+2025-03-01,Paid Search,Canada,853.93
+2025-03-01,Paid Search,Germany,2103.77
+2025-03-01,Paid Search,India,4586.58
+2025-03-01,Paid Search,Singapore,1055.87
+2025-03-01,Paid Search,United Arab Emirates,2616.3
+2025-03-01,Paid Search,United Kingdom,1019.99
+2025-03-01,Paid Search,United States,2568.07
+2025-03-01,Referral,Australia,401.28
+2025-03-01,Referral,Canada,430.1
+2025-03-01,Referral,Germany,791.62
+2025-03-01,Referral,India,1379.54
+2025-03-01,Referral,Singapore,405.93
+2025-03-01,Referral,United States,968.7
+2025-03-01,Social Media,Canada,1567.21
+2025-03-01,Social Media,Germany,2095.1
+2025-03-01,Social Media,India,2245.65
+2025-03-01,Social Media,Singapore,650.58
+2025-03-01,Social Media,United Arab Emirates,2267.09
+2025-03-01,Social Media,United Kingdom,1524.51
+2025-03-01,Social Media,United States,2518.78
+2025-04-01,Email,Germany,567.55
+2025-04-01,Email,India,799.07
+2025-04-01,Email,United States,1191.29
+2025-04-01,Organic,Australia,646.03
+2025-04-01,Organic,Canada,148.9
+2025-04-01,Organic,Germany,686.8
+2025-04-01,Organic,India,1422.33
+2025-04-01,Organic,Singapore,357.59
+2025-04-01,Organic,United Arab Emirates,255.11
+2025-04-01,Organic,United Kingdom,134.61
+2025-04-01,Organic,United States,963.72
+2025-04-01,Paid Search,Australia,2108.64
+2025-04-01,Paid Search,Canada,1001.24
+2025-04-01,Paid Search,India,3054.77
+2025-04-01,Paid Search,Singapore,877.81
+2025-04-01,Paid Search,United Arab Emirates,1054.52
+2025-04-01,Paid Search,United Kingdom,2382.75
+2025-04-01,Paid Search,United States,8273.38
+2025-04-01,Referral,Australia,430.28
+2025-04-01,Referral,Canada,330.37
+2025-04-01,Referral,India,1945.47
+2025-04-01,Referral,United Arab Emirates,933.8
+2025-04-01,Referral,United States,1287.55
+2025-04-01,Social Media,Australia,2949.4
+2025-04-01,Social Media,Canada,804.75
+2025-04-01,Social Media,Germany,1360.78
+2025-04-01,Social Media,India,3795.07
+2025-04-01,Social Media,Singapore,1526.93
+2025-04-01,Social Media,United States,662.75
+2025-05-01,Email,Germany,560.26
+2025-05-01,Email,India,1356.28
+2025-05-01,Email,Singapore,355.29
+2025-05-01,Email,United Arab Emirates,329.44
+2025-05-01,Email,United Kingdom,513.27
+2025-05-01,Organic,Australia,137.85
+2025-05-01,Organic,Germany,868.98
+2025-05-01,Organic,India,848.9
+2025-05-01,Organic,United Arab Emirates,423.39
+2025-05-01,Organic,United Kingdom,162.55
+2025-05-01,Organic,United States,630.24
+2025-05-01,Paid Search,Australia,773.63
+2025-05-01,Paid Search,Germany,2088.62
+2025-05-01,Paid Search,India,7324.91
+2025-05-01,Paid Search,United Kingdom,3076.12
+2025-05-01,Paid Search,United States,1793.2
+2025-05-01,Referral,Australia,394.23
+2025-05-01,Referral,Canada,479.5
+2025-05-01,Referral,India,1289.36
+2025-05-01,Referral,United Kingdom,438.34
+2025-05-01,Referral,United States,882.03
+2025-05-01,Social Media,Australia,2331.04
+2025-05-01,Social Media,Germany,777.73
+2025-05-01,Social Media,India,5310.9
+2025-05-01,Social Media,United Arab Emirates,1357.33
+2025-05-01,Social Media,United States,2869.18
+2025-06-01,Email,Australia,356.11
+2025-06-01,Email,India,269.06
+2025-06-01,Email,United Arab Emirates,276.63
+2025-06-01,Email,United States,1033.32
+2025-06-01,Organic,Australia,139.91
+2025-06-01,Organic,Germany,419.01
+2025-06-01,Organic,India,849.49
+2025-06-01,Organic,Singapore,288.43
+2025-06-01,Organic,United Arab Emirates,320.15
+2025-06-01,Organic,United Kingdom,534.76
+2025-06-01,Organic,United States,908.07
+2025-06-01,Paid Search,Australia,1077.87
+2025-06-01,Paid Search,Germany,1479.67
+2025-06-01,Paid Search,India,7697.27
+2025-06-01,Paid Search,United Kingdom,1461.72
+2025-06-01,Paid Search,United States,1870.06
+2025-06-01,Referral,Australia,953.32
+2025-06-01,Referral,Canada,353.96
+2025-06-01,Referral,Germany,869.64
+2025-06-01,Referral,India,2210.51
+2025-06-01,Referral,United Arab Emirates,336.57
+2025-06-01,Referral,United Kingdom,389.23
+2025-06-01,Referral,United States,1027.08
+2025-06-01,Social Media,Australia,658.61
+2025-06-01,Social Media,Canada,785.91
+2025-06-01,Social Media,Germany,641.38
+2025-06-01,Social Media,India,9034.63
+2025-06-01,Social Media,Singapore,1554.7
+2025-06-01,Social Media,United Kingdom,3168.46
+2025-06-01,Social Media,United States,3396.67
+2025-07-01,Email,Canada,314.13
+2025-07-01,Email,Germany,312.81
+2025-07-01,Email,India,1537.82
+2025-07-01,Email,Singapore,285.15
+2025-07-01,Email,United Kingdom,353.28
+2025-07-01,Email,United States,250.55
+2025-07-01,Organic,Australia,315.97
+2025-07-01,Organic,Canada,122.13
+2025-07-01,Organic,Germany,460.03
+2025-07-01,Organic,India,1048.47
+2025-07-01,Organic,United Arab Emirates,250.12
+2025-07-01,Organic,United Kingdom,123.17
+2025-07-01,Organic,United States,1064.02
+2025-07-01,Paid Search,Australia,1532.48
+2025-07-01,Paid Search,Canada,849.4
+2025-07-01,Paid Search,Germany,2667.94
+2025-07-01,Paid Search,India,7287.79
+2025-07-01,Paid Search,Singapore,2105.74
+2025-07-01,Paid Search,United Arab Emirates,725.52
+2025-07-01,Paid Search,United Kingdom,3144.45
+2025-07-01,Paid Search,United States,3657.23
+2025-07-01,Referral,Australia,771.29
+2025-07-01,Referral,Canada,445.27
+2025-07-01,Referral,Germany,323.96
+2025-07-01,Referral,India,2247.85
+2025-07-01,Referral,Singapore,1185.79
+2025-07-01,Referral,United Kingdom,395.4
+2025-07-01,Referral,United States,699.57
+2025-07-01,Social Media,Australia,1250.78
+2025-07-01,Social Media,Canada,2350.83
+2025-07-01,Social Media,Germany,562.91
+2025-07-01,Social Media,India,4544.81
+2025-07-01,Social Media,Singapore,649.7
+2025-07-01,Social Media,United Arab Emirates,1271.67
+2025-07-01,Social Media,United Kingdom,1294.03
+2025-07-01,Social Media,United States,1188.62
+2025-08-01,Email,Germany,520.01
+2025-08-01,Email,India,306.86
+2025-08-01,Email,Singapore,614.8
+2025-08-01,Email,United Kingdom,351.56
+2025-08-01,Organic,Australia,455.8
+2025-08-01,Organic,Canada,146.27
+2025-08-01,Organic,Germany,502.84
+2025-08-01,Organic,India,328.33
+2025-08-01,Organic,Singapore,146.76
+2025-08-01,Organic,United Kingdom,331.1
+2025-08-01,Organic,United States,526.44
+2025-08-01,Paid Search,Australia,941.48
+2025-08-01,Paid Search,Canada,1961.45
+2025-08-01,Paid Search,Germany,1700.46
+2025-08-01,Paid Search,India,5356.58
+2025-08-01,Paid Search,Singapore,2972.67
+2025-08-01,Paid Search,United Arab Emirates,1634.61
+2025-08-01,Paid Search,United Kingdom,1558.43
+2025-08-01,Paid Search,United States,3419.5
+2025-08-01,Referral,Australia,668.54
+2025-08-01,Referral,India,905.15
+2025-08-01,Referral,United Arab Emirates,437.38
+2025-08-01,Referral,United Kingdom,916.98
+2025-08-01,Referral,United States,471.64
+2025-08-01,Social Media,Australia,1435.94
+2025-08-01,Social Media,Canada,1537.29
+2025-08-01,Social Media,Germany,2091.71
+2025-08-01,Social Media,India,6240.23
+2025-08-01,Social Media,Singapore,710.28
+2025-08-01,Social Media,United Kingdom,766.17
+2025-08-01,Social Media,United States,4459.07
+2025-09-01,Email,Australia,322.43
+2025-09-01,Email,India,928.28
+2025-09-01,Email,Singapore,269.98
+2025-09-01,Organic,Australia,322.28
+2025-09-01,Organic,Canada,142.22
+2025-09-01,Organic,Germany,157.74
+2025-09-01,Organic,India,1275.96
+2025-09-01,Organic,Singapore,160.27
+2025-09-01,Organic,United Arab Emirates,322.03
+2025-09-01,Organic,United Kingdom,145.04
+2025-09-01,Organic,United States,787.4
+2025-09-01,Paid Search,Australia,1046.43
+2025-09-01,Paid Search,Germany,744.52
+2025-09-01,Paid Search,India,5009.74
+2025-09-01,Paid Search,Singapore,766.36
+2025-09-01,Paid Search,United Arab Emirates,1775.22
+2025-09-01,Paid Search,United Kingdom,2337.2
+2025-09-01,Paid Search,United States,4006.69
+2025-09-01,Referral,Australia,325.95
+2025-09-01,Referral,India,1728.73
+2025-09-01,Referral,Singapore,768.48
+2025-09-01,Referral,United Arab Emirates,362.41
+2025-09-01,Referral,United States,473.67
+2025-09-01,Social Media,Australia,641.78
+2025-09-01,Social Media,Canada,1857.83
+2025-09-01,Social Media,Germany,1361.62
+2025-09-01,Social Media,India,3223.14
+2025-09-01,Social Media,United Arab Emirates,763.79
+2025-09-01,Social Media,United Kingdom,2842.22
+2025-09-01,Social Media,United States,6030.21
+2025-10-01,Email,Australia,871.96
+2025-10-01,Email,Canada,334.07
+2025-10-01,Email,India,840.2
+2025-10-01,Email,Singapore,242.18
+2025-10-01,Organic,Australia,165.8
+2025-10-01,Organic,Canada,127.95
+2025-10-01,Organic,Germany,446.0
+2025-10-01,Organic,India,1189.86
+2025-10-01,Organic,Singapore,351.0
+2025-10-01,Organic,United Arab Emirates,269.52
+2025-10-01,Organic,United Kingdom,340.58
+2025-10-01,Organic,United States,999.4
+2025-10-01,Paid Search,Germany,2104.97
+2025-10-01,Paid Search,India,12161.46
+2025-10-01,Paid Search,United Arab Emirates,2256.65
+2025-10-01,Paid Search,United Kingdom,2119.96
+2025-10-01,Paid Search,United States,5102.26
+2025-10-01,Referral,India,1499.88
+2025-10-01,Referral,Singapore,382.28
+2025-10-01,Referral,United Kingdom,397.64
+2025-10-01,Referral,United States,715.27
+2025-10-01,Social Media,Australia,594.66
+2025-10-01,Social Media,Germany,794.37
+2025-10-01,Social Media,India,5917.68
+2025-10-01,Social Media,Singapore,1385.94
+2025-10-01,Social Media,United Arab Emirates,2330.67
+2025-10-01,Social Media,United Kingdom,4081.22
+2025-10-01,Social Media,United States,5604.29
+2025-11-01,Email,India,1393.75
+2025-11-01,Email,Singapore,352.12
+2025-11-01,Email,United States,1221.14
+2025-11-01,Organic,Australia,273.75
+2025-11-01,Organic,Canada,258.99
+2025-11-01,Organic,Germany,537.97
+2025-11-01,Organic,India,760.51
+2025-11-01,Organic,United Kingdom,171.74
+2025-11-01,Organic,United States,474.48
+2025-11-01,Paid Search,Australia,879.72
+2025-11-01,Paid Search,Germany,1028.99
+2025-11-01,Paid Search,India,4241.71
+2025-11-01,Paid Search,Singapore,996.65
+2025-11-01,Paid Search,United Arab Emirates,883.23
+2025-11-01,Paid Search,United Kingdom,2086.12
+2025-11-01,Paid Search,United States,3604.63
+2025-11-01,Referral,India,1116.39
+2025-11-01,Referral,United Kingdom,436.12
+2025-11-01,Referral,United States,457.62
+2025-11-01,Social Media,Canada,798.29
+2025-11-01,Social Media,India,693.95
+2025-11-01,Social Media,Singapore,1366.5
+2025-11-01,Social Media,United Arab Emirates,601.8
+2025-11-01,Social Media,United Kingdom,570.99
+2025-11-01,Social Media,United States,5745.78
+2025-12-01,Email,Germany,327.03
+2025-12-01,Email,India,1236.86
+2025-12-01,Email,United Arab Emirates,310.01
+2025-12-01,Email,United States,485.6
+2025-12-01,Organic,Australia,147.23
+2025-12-01,Organic,Canada,350.56
+2025-12-01,Organic,Germany,147.72
+2025-12-01,Organic,India,2167.88
+2025-12-01,Organic,Singapore,142.63
+2025-12-01,Organic,United Arab Emirates,252.6
+2025-12-01,Organic,United Kingdom,278.83
+2025-12-01,Organic,United States,750.63
+2025-12-01,Paid Search,Australia,1856.58
+2025-12-01,Paid Search,Canada,2146.86
+2025-12-01,Paid Search,Germany,1701.14
+2025-12-01,Paid Search,India,7203.27
+2025-12-01,Paid Search,United Arab Emirates,735.4
+2025-12-01,Paid Search,United Kingdom,5410.84
+2025-12-01,Paid Search,United States,2866.83
+2025-12-01,Referral,Australia,1855.38
+2025-12-01,Referral,Canada,671.47
+2025-12-01,Referral,Germany,354.86
+2025-12-01,Referral,India,1324.81
+2025-12-01,Referral,Singapore,924.23
+2025-12-01,Referral,United Arab Emirates,320.73
+2025-12-01,Referral,United Kingdom,331.1
+2025-12-01,Referral,United States,2236.55
+2025-12-01,Social Media,Australia,2575.7
+2025-12-01,Social Media,Canada,662.13
+2025-12-01,Social Media,Germany,1291.74
+2025-12-01,Social Media,India,8093.98
+2025-12-01,Social Media,Singapore,820.05
+2025-12-01,Social Media,United Arab Emirates,3280.27
+2025-12-01,Social Media,United States,2584.22
+2026-01-01,Email,Australia,264.05
+2026-01-01,Email,Canada,339.36
+2026-01-01,Email,Germany,341.88
+2026-01-01,Email,India,565.03
+2026-01-01,Email,United Kingdom,618.72
+2026-01-01,Email,United States,860.66
+2026-01-01,Organic,Australia,120.9
+2026-01-01,Organic,Canada,289.28
+2026-01-01,Organic,Germany,173.7
+2026-01-01,Organic,India,1714.76
+2026-01-01,Organic,Singapore,126.23
+2026-01-01,Organic,United Arab Emirates,276.83
+2026-01-01,Organic,United Kingdom,497.73
+2026-01-01,Organic,United States,827.29
+2026-01-01,Paid Search,Australia,1654.33
+2026-01-01,Paid Search,Canada,739.15
+2026-01-01,Paid Search,Germany,5211.44
+2026-01-01,Paid Search,India,7156.49
+2026-01-01,Paid Search,United Arab Emirates,2108.49
+2026-01-01,Paid Search,United Kingdom,4939.85
+2026-01-01,Paid Search,United States,2980.85
+2026-01-01,Referral,Australia,891.92
+2026-01-01,Referral,Canada,428.04
+2026-01-01,Referral,India,696.31
+2026-01-01,Referral,Singapore,348.44
+2026-01-01,Referral,United Arab Emirates,400.06
+2026-01-01,Referral,United Kingdom,430.5
+2026-01-01,Referral,United States,974.26
+2026-01-01,Social Media,Australia,1425.99
+2026-01-01,Social Media,Germany,1616.79
+2026-01-01,Social Media,India,7143.42
+2026-01-01,Social Media,Singapore,647.62
+2026-01-01,Social Media,United Arab Emirates,1672.58
+2026-01-01,Social Media,United Kingdom,1304.17
+2026-01-01,Social Media,United States,4544.39
+2026-02-01,Email,India,1288.15
+2026-02-01,Email,Singapore,357.92
+2026-02-01,Email,United Arab Emirates,267.68
+2026-02-01,Email,United Kingdom,265.93
+2026-02-01,Email,United States,1459.13
+2026-02-01,Organic,Canada,456.46
+2026-02-01,Organic,Germany,506.64
+2026-02-01,Organic,India,1257.26
+2026-02-01,Organic,United Arab Emirates,337.56
+2026-02-01,Organic,United Kingdom,274.91
+2026-02-01,Organic,United States,501.51
+2026-02-01,Paid Search,Germany,947.11
+2026-02-01,Paid Search,India,3586.97
+2026-02-01,Paid Search,United Arab Emirates,948.48
+2026-02-01,Paid Search,United Kingdom,1756.63
+2026-02-01,Paid Search,United States,4737.98
+2026-02-01,Referral,Canada,437.89
+2026-02-01,Referral,Germany,322.2
+2026-02-01,Referral,India,1674.39
+2026-02-01,Referral,Singapore,344.49
+2026-02-01,Referral,United Arab Emirates,373.86
+2026-02-01,Referral,United Kingdom,390.98
+2026-02-01,Referral,United States,1426.68
+2026-02-01,Social Media,Australia,1953.47
+2026-02-01,Social Media,Canada,3157.63
+2026-02-01,Social Media,Germany,654.38
+2026-02-01,Social Media,India,4993.69
+2026-02-01,Social Media,United Arab Emirates,2726.09
+2026-02-01,Social Media,United Kingdom,2925.81
+2026-02-01,Social Media,United States,7104.65
+2026-03-01,Email,Canada,299.8
+2026-03-01,Email,Germany,322.5
+2026-03-01,Email,India,671.46
+2026-03-01,Email,Singapore,289.07
+2026-03-01,Email,United Arab Emirates,294.09
+2026-03-01,Email,United Kingdom,540.86
+2026-03-01,Email,United States,1302.87
+2026-03-01,Organic,Australia,169.94
+2026-03-01,Organic,Canada,154.45
+2026-03-01,Organic,Germany,244.63
+2026-03-01,Organic,India,1464.27
+2026-03-01,Organic,Singapore,160.01
+2026-03-01,Organic,United Arab Emirates,281.11
+2026-03-01,Organic,United Kingdom,867.33
+2026-03-01,Organic,United States,299.42
+2026-03-01,Paid Search,Canada,3014.05
+2026-03-01,Paid Search,Germany,1930.05
+2026-03-01,Paid Search,India,8155.28
+2026-03-01,Paid Search,Singapore,1009.98
+2026-03-01,Paid Search,United Arab Emirates,4117.19
+2026-03-01,Paid Search,United States,7386.46
+2026-03-01,Referral,Canada,331.17
+2026-03-01,Referral,India,2376.64
+2026-03-01,Referral,Singapore,890.12
+2026-03-01,Referral,United Arab Emirates,1350.25
+2026-03-01,Referral,United Kingdom,458.14
+2026-03-01,Social Media,Canada,2992.14
+2026-03-01,Social Media,Germany,1509.47
+2026-03-01,Social Media,India,3924.64
+2026-03-01,Social Media,Singapore,572.74
+2026-03-01,Social Media,United Arab Emirates,797.65
+2026-03-01,Social Media,United Kingdom,3182.46
+2026-03-01,Social Media,United States,2403.46
+2026-04-01,Email,Australia,795.26
+2026-04-01,Email,Germany,343.24
+2026-04-01,Email,India,1779.38
+2026-04-01,Email,United Kingdom,298.12
+2026-04-01,Email,United States,255.08
+2026-04-01,Organic,Australia,273.55
+2026-04-01,Organic,Canada,420.89
+2026-04-01,Organic,Germany,631.48
+2026-04-01,Organic,India,1143.13
+2026-04-01,Organic,Singapore,312.81
+2026-04-01,Organic,United Arab Emirates,173.42
+2026-04-01,Organic,United Kingdom,120.64
+2026-04-01,Organic,United States,430.19
+2026-04-01,Paid Search,Australia,3300.19
+2026-04-01,Paid Search,Canada,1981.23
+2026-04-01,Paid Search,Germany,2895.34
+2026-04-01,Paid Search,India,6244.34
+2026-04-01,Paid Search,Singapore,2498.37
+2026-04-01,Paid Search,United Arab Emirates,1027.99
+2026-04-01,Paid Search,United Kingdom,2741.43
+2026-04-01,Paid Search,United States,3100.83
+2026-04-01,Referral,Canada,452.65
+2026-04-01,Referral,Germany,357.37
+2026-04-01,Referral,India,1766.57
+2026-04-01,Referral,United Arab Emirates,811.81
+2026-04-01,Referral,United Kingdom,1207.14
+2026-04-01,Referral,United States,811.18
+2026-04-01,Social Media,Australia,833.13
+2026-04-01,Social Media,Canada,2171.1
+2026-04-01,Social Media,Germany,572.37
+2026-04-01,Social Media,India,6621.21
+2026-04-01,Social Media,Singapore,1277.73
+2026-04-01,Social Media,United Arab Emirates,1383.31
+2026-04-01,Social Media,United Kingdom,1580.95
+2026-04-01,Social Media,United States,4669.47
+2026-05-01,Email,Australia,267.91
+2026-05-01,Email,Germany,345.22
+2026-05-01,Email,India,762.2
+2026-05-01,Email,United States,302.0
+2026-05-01,Organic,Australia,524.61
+2026-05-01,Organic,Germany,423.72
+2026-05-01,Organic,India,1506.84
+2026-05-01,Organic,Singapore,532.63
+2026-05-01,Organic,United Arab Emirates,154.43
+2026-05-01,Organic,United Kingdom,141.72
+2026-05-01,Organic,United States,499.24
+2026-05-01,Paid Search,Canada,864.53
+2026-05-01,Paid Search,India,4051.97
+2026-05-01,Paid Search,United Arab Emirates,1984.8
+2026-05-01,Paid Search,United States,4241.49
+2026-05-01,Referral,Australia,1041.56
+2026-05-01,Referral,Canada,406.99
+2026-05-01,Referral,India,2265.67
+2026-05-01,Referral,Singapore,409.97
+2026-05-01,Referral,United Arab Emirates,406.67
+2026-05-01,Referral,United Kingdom,866.15
+2026-05-01,Referral,United States,1022.11
+2026-05-01,Social Media,Australia,1466.44
+2026-05-01,Social Media,Canada,581.86
+2026-05-01,Social Media,Germany,1209.43
+2026-05-01,Social Media,India,6892.88
+2026-05-01,Social Media,Singapore,1463.98
+2026-05-01,Social Media,United Arab Emirates,829.97
+2026-05-01,Social Media,United Kingdom,1804.6
+2026-05-01,Social Media,United States,1383.52
+2026-06-01,Email,Germany,347.27
+2026-06-01,Email,India,1026.01
+2026-06-01,Email,United Arab Emirates,290.78
+2026-06-01,Email,United Kingdom,329.36
+2026-06-01,Email,United States,980.76
+2026-06-01,Organic,Australia,496.18
+2026-06-01,Organic,Canada,163.54
+2026-06-01,Organic,Germany,464.92
+2026-06-01,Organic,India,634.29
+2026-06-01,Organic,United Kingdom,551.09
+2026-06-01,Paid Search,Australia,2345.47
+2026-06-01,Paid Search,Canada,1482.44
+2026-06-01,Paid Search,Germany,1043.71
+2026-06-01,Paid Search,India,4712.29
+2026-06-01,Paid Search,United Kingdom,5560.79
+2026-06-01,Paid Search,United States,2916.83
+2026-06-01,Referral,Australia,371.53
+2026-06-01,Referral,Canada,384.79
+2026-06-01,Referral,Germany,658.1
+2026-06-01,Referral,India,936.56
+2026-06-01,Referral,United Arab Emirates,479.43
+2026-06-01,Referral,United Kingdom,757.85
+2026-06-01,Referral,United States,1063.5
+2026-06-01,Social Media,Australia,1515.23
+2026-06-01,Social Media,Canada,772.17
+2026-06-01,Social Media,Germany,1809.04
+2026-06-01,Social Media,India,2785.33
+2026-06-01,Social Media,United Kingdom,3073.7
+2026-06-01,Social Media,United States,1876.34
+2026-07-01,Email,India,299.25
+2026-07-01,Email,United Arab Emirates,287.96
+2026-07-01,Email,United Kingdom,297.0
+2026-07-01,Organic,Canada,572.23
+2026-07-01,Organic,India,746.32
+2026-07-01,Organic,Singapore,124.57
+2026-07-01,Organic,United Arab Emirates,407.15
+2026-07-01,Organic,United Kingdom,151.37
+2026-07-01,Organic,United States,398.33
+2026-07-01,Paid Search,Australia,2835.56
+2026-07-01,Paid Search,Canada,994.23
+2026-07-01,Paid Search,India,7288.44
+2026-07-01,Paid Search,United Arab Emirates,3179.2
+2026-07-01,Paid Search,United Kingdom,4256.56
+2026-07-01,Paid Search,United States,5297.46
+2026-07-01,Referral,Australia,460.05
+2026-07-01,Referral,Canada,370.51
+2026-07-01,Referral,Germany,1137.57
+2026-07-01,Referral,India,1387.47
+2026-07-01,Referral,United Arab Emirates,459.05
+2026-07-01,Referral,United Kingdom,404.72
+2026-07-01,Referral,United States,1764.67
+2026-07-01,Social Media,Germany,2359.88
+2026-07-01,Social Media,India,8779.2
+2026-07-01,Social Media,United Arab Emirates,4434.65
+2026-07-01,Social Media,United Kingdom,670.43
+2026-07-01,Social Media,United States,1864.83
+2026-08-01,Email,Australia,331.96
+2026-08-01,Email,Canada,332.46
+2026-08-01,Email,Germany,301.3
+2026-08-01,Email,United Arab Emirates,329.13
+2026-08-01,Email,United Kingdom,527.95
+2026-08-01,Email,United States,303.55
+2026-08-01,Organic,Australia,418.53
+2026-08-01,Organic,Canada,179.5
+2026-08-01,Organic,Germany,290.92
+2026-08-01,Organic,India,1455.7
+2026-08-01,Organic,United Arab Emirates,131.77
+2026-08-01,Organic,United Kingdom,539.21
+2026-08-01,Organic,United States,719.81
+2026-08-01,Paid Search,Australia,2015.77
+2026-08-01,Paid Search,Canada,2678.96
+2026-08-01,Paid Search,Germany,959.69
+2026-08-01,Paid Search,India,4863.47
+2026-08-01,Paid Search,United Arab Emirates,766.93
+2026-08-01,Paid Search,United States,3087.12
+2026-08-01,Referral,Australia,383.05
+2026-08-01,Referral,India,2279.8
+2026-08-01,Referral,United Kingdom,394.89
+2026-08-01,Social Media,Australia,644.77
+2026-08-01,Social Media,Canada,733.04
+2026-08-01,Social Media,Germany,3856.94
+2026-08-01,Social Media,India,6431.84
+2026-08-01,Social Media,Singapore,674.63
+2026-08-01,Social Media,United Arab Emirates,1283.54
+2026-08-01,Social Media,United Kingdom,1806.01
+2026-08-01,Social Media,United States,3584.31
+2026-09-01,Email,Canada,244.58
+2026-09-01,Email,India,1028.68
+2026-09-01,Email,United Kingdom,891.7
+2026-09-01,Email,United States,626.2
+2026-09-01,Organic,Australia,288.0
+2026-09-01,Organic,Canada,240.44
+2026-09-01,Organic,Germany,334.66
+2026-09-01,Organic,India,1484.27
+2026-09-01,Organic,Singapore,288.79
+2026-09-01,Organic,United Arab Emirates,165.54
+2026-09-01,Organic,United Kingdom,140.85
+2026-09-01,Organic,United States,794.25
+2026-09-01,Paid Search,Australia,981.25
+2026-09-01,Paid Search,Canada,1073.69
+2026-09-01,Paid Search,India,9966.2
+2026-09-01,Paid Search,United Arab Emirates,2185.48
+2026-09-01,Paid Search,United Kingdom,2835.0
+2026-09-01,Paid Search,United States,3767.39
+2026-09-01,Referral,Australia,339.74
+2026-09-01,Referral,Canada,440.04
+2026-09-01,Referral,Germany,379.97
+2026-09-01,Referral,India,2938.6
+2026-09-01,Referral,United Arab Emirates,362.95
+2026-09-01,Referral,United Kingdom,348.34
+2026-09-01,Referral,United States,766.72
+2026-09-01,Social Media,Australia,617.79
+2026-09-01,Social Media,Germany,3345.18
+2026-09-01,Social Media,India,6108.19
+2026-09-01,Social Media,Singapore,1141.02
+2026-09-01,Social Media,United Arab Emirates,667.66
+2026-09-01,Social Media,United Kingdom,815.61
+2026-09-01,Social Media,United States,2907.21
+2026-10-01,Email,India,1490.91
+2026-10-01,Email,Singapore,304.44
+2026-10-01,Email,United Arab Emirates,276.46
+2026-10-01,Email,United Kingdom,286.61
+2026-10-01,Email,United States,263.65
+2026-10-01,Organic,Australia,487.89
+2026-10-01,Organic,Canada,268.37
+2026-10-01,Organic,Germany,145.49
+2026-10-01,Organic,India,878.03
+2026-10-01,Organic,Singapore,288.7
+2026-10-01,Organic,United Arab Emirates,280.45
+2026-10-01,Organic,United Kingdom,290.72
+2026-10-01,Organic,United States,809.68
+2026-10-01,Paid Search,Germany,983.71
+2026-10-01,Paid Search,India,6750.31
+2026-10-01,Paid Search,Singapore,810.96
+2026-10-01,Paid Search,United Arab Emirates,871.29
+2026-10-01,Paid Search,United States,4557.39
+2026-10-01,Referral,Australia,458.79
+2026-10-01,Referral,Canada,747.32
+2026-10-01,Referral,Germany,412.52
+2026-10-01,Referral,India,2351.99
+2026-10-01,Referral,United Arab Emirates,361.77
+2026-10-01,Referral,United Kingdom,873.06
+2026-10-01,Referral,United States,2549.0
+2026-10-01,Social Media,Australia,1203.82
+2026-10-01,Social Media,Canada,835.72
+2026-10-01,Social Media,Germany,779.06
+2026-10-01,Social Media,India,6120.21
+2026-10-01,Social Media,Singapore,2150.25
+2026-10-01,Social Media,United States,3305.21
+2026-11-01,Email,Australia,271.41
+2026-11-01,Email,India,1390.15
+2026-11-01,Email,United Arab Emirates,1551.01
+2026-11-01,Email,United Kingdom,284.33
+2026-11-01,Organic,Canada,513.24
+2026-11-01,Organic,Germany,293.08
+2026-11-01,Organic,India,1048.71
+2026-11-01,Organic,Singapore,129.15
+2026-11-01,Organic,United Kingdom,529.35
+2026-11-01,Organic,United States,571.77
+2026-11-01,Paid Search,Australia,862.36
+2026-11-01,Paid Search,Germany,1827.1
+2026-11-01,Paid Search,India,9274.93
+2026-11-01,Paid Search,United Arab Emirates,875.58
+2026-11-01,Paid Search,United Kingdom,2113.79
+2026-11-01,Paid Search,United States,5874.19
+2026-11-01,Referral,Australia,338.09
+2026-11-01,Referral,Canada,958.53
+2026-11-01,Referral,Germany,355.16
+2026-11-01,Referral,India,1413.44
+2026-11-01,Referral,Singapore,455.31
+2026-11-01,Referral,United Kingdom,444.41
+2026-11-01,Referral,United States,341.26
+2026-11-01,Social Media,Australia,1139.48
+2026-11-01,Social Media,Germany,1823.5
+2026-11-01,Social Media,India,6052.23
+2026-11-01,Social Media,Singapore,1563.54
+2026-11-01,Social Media,United Arab Emirates,669.96
+2026-11-01,Social Media,United Kingdom,2275.03
+2026-11-01,Social Media,United States,2320.28
