@@ -5,6 +5,7 @@ An interactive business dashboard built with Streamlit and Plotly for the Rabtec
 
 **Live dashboard:** https://kpi-dashboard-bkzxgw2vsf6bb9sjlq6db2.streamlit.app/
 **Dashboard PDF export:** [Dashboard_PDF.pdf](Dashboard_PDF.pdf)
+**Executive Decision Report (Task 6):** [Executive_Decision_Report.pdf](Executive_Decision_Report.pdf)
 
 ## KPIs
 - **Revenue**: total order value
